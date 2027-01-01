@@ -1,14 +1,25 @@
+
 import React from 'react'
 import { Route, Routes } from 'react-router-dom';
-import Feed from './components/feed';
+
+import Navbar from './components/Navbar';
+import Home from './components/Home';
+import Feed from './components/Feed';
 import CreatePost from './components/CreatePost';
 
 const App = () => {
   return (
-    <Routes>
-      <Route path ='/' element={<CreatePost/>}/>
-      <Route path ='/feed' element={<Feed/>}/>
-    </Routes>
+    <>
+      <Navbar />
+
+      <Routes>
+        <Route path='/' element={<Home />} />
+
+        <Route path='/create-post' element={<CreatePost />} />
+
+        <Route path='/feed' element={<Feed />} />
+      </Routes>
+    </>
   )
 }
 
